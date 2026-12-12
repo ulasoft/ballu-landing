@@ -34,12 +34,31 @@ module.exports = async function handler(req, res) {
 
   const source = String(body.source || '').slice(0, 50);
   const time = new Date().toLocaleString('ru-RU', { timeZone: 'Asia/Tashkent' });
+
+  // Ad tracking from the UTM tags on the ad link (set in Meta Ads Manager → URL parameters).
+  const utm = (k) => String(body[k] || '').trim().slice(0, 200);
+  const PLATFORMS = { fb: 'Facebook', ig: 'Instagram', an: 'Audience Network', msg: 'Messenger' };
+  const utmSource = utm('utm_source');
+  const platform = PLATFORMS[utmSource.toLowerCase()] || utmSource;
+  const ad = utm('utm_content');
+  const adSet = utm('utm_term');
+  const campaign = utm('utm_campaign');
+  const hasAd = Boolean(ad || adSet || campaign || platform);
+  const adLines = hasAd
+    ? '\n📣 <b>Reklama</b>\n' +
+      (ad ? '🎯 Reklama: ' + escapeHtml(ad) + '\n' : '') +
+      (adSet ? '👥 Auditoriya: ' + escapeHtml(adSet) + '\n' : '') +
+      (platform ? '📱 Platforma: ' + escapeHtml(platform) + '\n' : '') +
+      (campaign ? '📂 Kampaniya: ' + escapeHtml(campaign) + '\n' : '')
+    : '\n📣 Manba: reklamasiz (toʻgʻridan-toʻgʻri)\n';
+
   const text =
     '🛒 <b>Yangi buyurtma</b>\n' +
     '📦 Ballu Home BEC/EM-2000 — 1 200 000 soʻm\n' +
     '👤 Ism: ' + escapeHtml(name) + '\n' +
     '📞 Telefon: ' + escapeHtml(phone) + '\n' +
     (source ? '📍 Forma: ' + escapeHtml(source) + '\n' : '') +
+    adLines +
     '🕒 ' + time;
 
   try {
