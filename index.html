@@ -17,6 +17,22 @@
   </script>
   <noscript><div><img src="https://mc.yandex.ru/watch/115048269" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
   <!-- /Yandex.Metrika counter -->
+  <!-- Meta Pixel Code (TruePrice Ballu Pixel) -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1178087411470243');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none" alt=""
+    src="https://www.facebook.com/tr?id=1178087411470243&ev=PageView&noscript=1"/></noscript>
+  <!-- End Meta Pixel Code -->
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/favicon.svg">
   <title>Ballu Home BEC/EM-2000 konvektor — 1 200 000 soʻm</title>
@@ -705,6 +721,8 @@
               try { sessionStorage.setItem('ordered', '1'); } catch (e) {}
               // Yandex Metrika goal "order" (create a JavaScript-event goal with id "order" in Metrika).
               try { if (window.ym) ym(115048269, 'reachGoal', 'order'); } catch (e) {}
+              // Meta Pixel: count the order as a Lead, so Ads Manager shows leads per ad.
+              try { if (window.fbq) fbq('track', 'Lead', { content_name: 'Ballu Home BEC/EM-2000', value: 1200000, currency: 'UZS' }); } catch (e) {}
             })
             .catch(function () {
               ok.textContent = 'Xatolik yuz berdi. Iltimos, qaytadan urinib koʻring.';
