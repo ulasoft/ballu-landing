@@ -54,7 +54,7 @@ module.exports = async function handler(req, res) {
 
   const text =
     '🛒 <b>Yangi buyurtma</b>\n' +
-    '📦 Ballu Home BEC/EM-2000 — 1 200 000 soʻm\n' +
+    '📦 Ballu ENZO BEC/EZMR-2000 — 1 450 000 soʻm\n' +
     '👤 Ism: ' + escapeHtml(name) + '\n' +
     '📞 Telefon: ' + escapeHtml(phone) + '\n' +
     (source ? '📍 Forma: ' + escapeHtml(source) + '\n' : '') +

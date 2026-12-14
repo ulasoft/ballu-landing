@@ -35,7 +35,7 @@
   <!-- End Meta Pixel Code -->
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/favicon.svg">
-  <title>Ballu Home BEC/EM-2000 konvektor — 1 200 000 soʻm</title>
+  <title>Ballu ENZO BEC/EZMR-2000 konvektor — 1 450 000 soʻm</title>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Onest:wght@400;500;600&display=swap">
   <style>
     :root {
@@ -116,10 +116,11 @@
 
     /* Product block */
     .product { display: grid; gap: 18px; padding: 14px 0 8px; }
+    .product > * { min-width: 0; }
     .gallery-main {
       position: relative;
       overflow: hidden;
-      aspect-ratio: 1 / 1;
+      aspect-ratio: 3 / 4;
       border-radius: var(--radius);
       background: #fff;
       border: 1px solid var(--line);
@@ -142,13 +143,16 @@
     }
     .thumbs {
       display: grid;
-      grid-template-columns: repeat(3, 72px);
-      gap: 10px;
+      grid-auto-flow: column;
+      grid-auto-columns: 60px;
+      gap: 8px;
       margin-top: 10px;
+      overflow-x: auto;
+      padding-bottom: 4px;
     }
     .thumbs button {
       padding: 0;
-      aspect-ratio: 1 / 1;
+      aspect-ratio: 3 / 4;
       overflow: hidden;
       border: 2px solid var(--line);
       border-radius: 10px;
@@ -457,22 +461,26 @@
     <div class="product">
       <div class="gallery">
         <div class="gallery-main">
-          <span class="badge">−43%</span>
-          <img id="mainImg" src="assets/ballu-enzo.jpg" alt="Ballu Home BEC/EM-2000 konvektori" width="900" height="900">
+          <span class="badge">−31%</span>
+          <img id="mainImg" src="assets/enzo-1.webp" alt="Ballu ENZO BEC/EZMR-2000 konvektori xonada" width="800" height="1066">
         </div>
         <div class="thumbs" aria-label="Mahsulot rasmlari">
-          <button type="button" aria-pressed="true" data-src="assets/ballu-enzo.jpg" data-alt="Ballu Home BEC/EM-2000 konvektori"><img src="assets/ballu-enzo.jpg" alt="" width="900" height="900"></button>
-          <button type="button" aria-pressed="false" data-src="assets/Ballu.jpg" data-alt="Oq Ballu konvektori"><img src="assets/Ballu.jpg" alt="" width="900" height="900"></button>
-          <button type="button" aria-pressed="false" data-src="assets/ballu-camino-eco-bec-em.jpg" data-alt="Ballu konvektori old koʻrinishi"><img src="assets/ballu-camino-eco-bec-em.jpg" alt="" width="600" height="600"></button>
+          <button type="button" aria-pressed="true" data-src="assets/enzo-1.webp" data-alt="Ballu ENZO BEC/EZMR-2000 konvektori xonada"><img src="assets/enzo-1.webp" alt="" width="800" height="1066"></button>
+          <button type="button" aria-pressed="false" data-src="assets/enzo-2.webp" data-alt="Ballu ENZO oʻlchamlari: 83 × 40 × 11,3 sm"><img src="assets/enzo-2.webp" alt="" width="800" height="1066" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-src="assets/enzo-3.webp" data-alt="Ballu ENZO BEC/EZMR-2000 old tomondan"><img src="assets/enzo-3.webp" alt="" width="800" height="1066" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-src="assets/enzo-4.webp" data-alt="Ballu ENZO yon tomondan"><img src="assets/enzo-4.webp" alt="" width="800" height="1066" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-src="assets/enzo-5.webp" data-alt="Ballu ENZO orqa tomoni — devorga mahkamlash"><img src="assets/enzo-5.webp" alt="" width="800" height="1066" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-src="assets/enzo-6.webp" data-alt="Ballu ENZO gʻildirakli oyoqchalari"><img src="assets/enzo-6.webp" alt="" width="800" height="1066" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-src="assets/enzo-7.webp" data-alt="Ballu ENZO termostat va quvvat tugmasi"><img src="assets/enzo-7.webp" alt="" width="800" height="1066" loading="lazy"></button>
         </div>
       </div>
 
       <div>
-        <nav class="crumbs" aria-label="Breadcrumb"><a href="#">Bosh sahifa</a> / Ballu Home konvektor</nav>
-        <h1>Ballu Home BEC/EM-2000 konvektori</h1>
-        <p class="subtitle">Gaz oʻchsa ham, uyingiz iliq — 25 m² gacha xonani 75 soniyada isitishni boshlaydi.</p>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="#">Bosh sahifa</a> / Ballu ENZO konvektor</nav>
+        <h1>Ballu ENZO BEC/EZMR-2000 konvektori</h1>
+        <p class="subtitle">Gaz oʻchsa ham, uyingiz iliq — 25 m² gacha xonani tez va bir tekis isitadi.</p>
         <div class="price-row">
-          <span class="price">1 200 000 soʻm</span>
+          <span class="price">1 450 000 soʻm</span>
           <span class="old-price">2 100 000 soʻm</span>
         </div>
         <div class="stock">Soni cheklangan — ulgurib qoling</div>
@@ -494,7 +502,7 @@
           <li>Eski isitgich havoni quritib, boshingiz ogʻriydimi?</li>
           <li>Ofis yoki doʻkonni arzon isitish kerakmi?</li>
         </ul>
-        <p class="pains-answer">✅ <b>Ballu Home</b> 25 m² xonani 75 soniyada isita boshlaydi va havoni quritmaydi.</p>
+        <p class="pains-answer">✅ <b>Ballu ENZO</b> 25 m² xonani tez isitadi va havoni quritmaydi.</p>
       </div>
     </section>
 
@@ -502,7 +510,7 @@
       <h2>Afzalliklari</h2>
       <div class="benefits">
         <div class="card benefit"><div class="emoji">☀️</div><h3>25 m² gacha isitadi</h3><p>Ikki quvvat rejimi: 1000 va 2000 Vt.</p></div>
-        <div class="card benefit"><div class="emoji">⚡</div><h3>75 soniyada ishga tushadi</h3><p>Yoqishingiz bilan xona iliqlasha boshlaydi.</p></div>
+        <div class="card benefit"><div class="emoji">⚡</div><h3>Tez qiziydi</h3><p>Monolit Thermoresist isitish elementi — yoqishingiz bilan iliqlik beradi.</p></div>
         <div class="card benefit"><div class="emoji">🌡</div><h3>Termostat</h3><p>Kerakli haroratni saqlab, oʻzi yoqib-oʻchiradi.</p></div>
         <div class="card benefit"><div class="emoji">👶</div><h3>Bolalar uchun xavfsiz</h3><p>Qizib ketish va agʻdarilishdan avtomatik himoya.</p></div>
         <div class="card benefit"><div class="emoji">💧</div><h3>Namlikdan himoya IP24</h3><p>Oshxona va hammomga ham mos.</p></div>
@@ -513,14 +521,17 @@
     <section>
       <h2>Xususiyatlari</h2>
       <dl class="card specs">
-        <div><dt>Model</dt><dd>Ballu Home BEC/EM-2000</dd></div>
+        <div><dt>Model</dt><dd>Ballu ENZO BEC/EZMR-2000</dd></div>
         <div><dt>Quvvat</dt><dd>1000 / 2000 Vt</dd></div>
         <div><dt>Isitish maydoni</dt><dd>25 m² gacha</dd></div>
-        <div><dt>Tarmoq kuchlanishi</dt><dd>220–240 V, 50 Gts</dd></div>
+        <div><dt>Tarmoq kuchlanishi</dt><dd>220 V, 50 Gts</dd></div>
         <div><dt>Boshqaruv</dt><dd>Mexanik termostat</dd></div>
+        <div><dt>Isitish elementi</dt><dd>Monolit (Thermoresist)</dd></div>
+        <div><dt>Himoya</dt><dd>Qizib ketish va agʻdarilishdan avtomatik oʻchish</dd></div>
         <div><dt>Himoya darajasi</dt><dd>IP24</dd></div>
         <div><dt>Oʻlchamlari</dt><dd>830 × 400 × 113 mm</dd></div>
-        <div><dt>Oʻrnatish</dt><dd>Devor yoki pol</dd></div>
+        <div><dt>Ogʻirligi</dt><dd>5,6 kg</dd></div>
+        <div><dt>Oʻrnatish</dt><dd>Devor yoki pol (gʻildirakli oyoqchalar va devor kronshteyni bilan)</dd></div>
         <div><dt>Ishlab chiqaruvchi</dt><dd>Ballu (Rossiya)</dd></div>
         <div><dt>Kafolat</dt><dd>36 oy</dd></div>
       </dl>
@@ -547,7 +558,7 @@
     </section>
 
     <div class="repeat-cta">
-      <a class="btn" href="#order">Buyurtma berish — 1 200 000 soʻm</a>
+      <a class="btn" href="#order">Buyurtma berish — 1 450 000 soʻm</a>
     </div>
   </main>
 
@@ -593,7 +604,7 @@
   </footer>
 
   <div class="buybar" id="buybar">
-    <div class="p"><s>2 100 000</s><b>1 200 000 soʻm</b></div>
+    <div class="p"><s>2 100 000</s><b>1 450 000 soʻm</b></div>
     <a class="btn" href="#order">Buyurtma berish</a>
   </div>
 
@@ -623,9 +634,9 @@
   <div class="modal" id="orderModal" hidden>
     <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
       <button class="modal-close" type="button" aria-label="Yopish">×</button>
-      <img src="assets/ballu-enzo.jpg" alt="" width="900" height="900" class="modal-img">
+      <img src="assets/enzo-3.webp" alt="" width="800" height="1066" class="modal-img">
       <h2 id="modalTitle">Buyurtma berish</h2>
-      <p class="modal-price"><s>2 100 000</s> <b>1 200 000 soʻm</b></p>
+      <p class="modal-price"><s>2 100 000</s> <b>1 450 000 soʻm</b></p>
       <form class="order-form" novalidate>
         <label>Ism
           <input name="name" autocomplete="name" required>
@@ -722,7 +733,7 @@
               // Yandex Metrika goal "order" (create a JavaScript-event goal with id "order" in Metrika).
               try { if (window.ym) ym(115048269, 'reachGoal', 'order'); } catch (e) {}
               // Meta Pixel: count the order as a Lead, so Ads Manager shows leads per ad.
-              try { if (window.fbq) fbq('track', 'Lead', { content_name: 'Ballu Home BEC/EM-2000', value: 1200000, currency: 'UZS' }); } catch (e) {}
+              try { if (window.fbq) fbq('track', 'Lead', { content_name: 'Ballu ENZO BEC/EZMR-2000', value: 1450000, currency: 'UZS' }); } catch (e) {}
             })
             .catch(function () {
               ok.textContent = 'Xatolik yuz berdi. Iltimos, qaytadan urinib koʻring.';
